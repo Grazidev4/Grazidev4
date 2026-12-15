@@ -49,7 +49,7 @@
 ### 🌐 Meu Portfólio Online
 
 <div align="center">
-  <p>Confira meus principais projetos e análises de dados reunidos em um só lugar:</p>
+  <br />
   <a href="https://grazidev4.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Acessar_Portfólio_Web-FF1493?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Acessar Portfólio" />
   </a>
