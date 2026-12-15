@@ -45,3 +45,12 @@
   <img src="https://img.shields.io/badge/SQL-Em%20Foco%20%F0%9F%93%8A-ff1493?style=for-the-badge&logo=postgresql&logoColor=white" />
   <br /><br />
 </div>
+
+### 🌐 Meu Portfólio Online
+
+<div align="center">
+  <p>Confira meus principais projetos e análises de dados reunidos em um só lugar:</p>
+  <a href="https://grazidev4.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Acessar_Portfólio_Web-FF1493?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Acessar Portfólio" />
+  </a>
+</div>
