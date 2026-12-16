@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
   <!-- Bonequinha -->
@@ -61,4 +61,3 @@
   </a>
 
 </div>
-```
